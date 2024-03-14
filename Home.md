@@ -1,13 +1,11 @@
-Welcome to the ggt wiki!
+# Welcome to the ggt wiki!
+## contents
+### branches
+[master](master)
+features
+customers/country1/c1
 
-# contents
-
-## branches
-### [master](master)
-### features
-### customers/country1/c1
-
-## tools
-### html
-### css
-### js
+### tools
+html
+css
+javascript
