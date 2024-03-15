@@ -8,9 +8,10 @@ ggt stands for "Git and GitHub Training", and this wiki **provides** __info__ on
 1. customers/country1/c1
 ---
 ### Tools
-- html
- - ~css~
-- ~javascript~
+|technology   | Used? |
+|html         | Yes   |
+|~css~        | No    |
+|~javascript~ | No    |
 ***
 Reference course: Learning Git and GitHub [Go to course][course-git-and-github]
 ___
